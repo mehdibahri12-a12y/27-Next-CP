@@ -1,0 +1,27 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 20px;
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+    .main {
+        padding: 1.5rem 15px;
+    }
+}
+
+/* For very small screens */
+@media (max-width: 480px) {
+    .main {
+        padding: 1rem 10px;
+    }
+}

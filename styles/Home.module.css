@@ -1,0 +1,97 @@
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+}
+
+.heroContent {
+    flex: 1;
+    padding-right: 2rem;
+}
+
+.title {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #7f8c8d;
+    margin-bottom: 2rem;
+}
+
+.ctaButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.primaryBtn,
+.secondaryBtn {
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.primaryBtn {
+    background: #3498db;
+    color: white;
+}
+
+.primaryBtn:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+.secondaryBtn {
+    background: transparent;
+    color: #3498db;
+    border: 2px solid #3498db;
+}
+
+.secondaryBtn:hover {
+    background: #3498db;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.heroImage {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profileImage {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.featured {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.skillCard {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.skillCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background: #3498db;
+    color: white;
+}
